@@ -18,11 +18,11 @@
  */
 
 @theme {
-  /* Typography — Petrona as the default font everywhere */
-  --default-font-family: "Petrona", Georgia, "Times New Roman", serif;
-  --font-sans: "Petrona", Georgia, "Times New Roman", serif;
-  --font-serif: "Petrona", Georgia, "Times New Roman", serif;
-  --font-display: "Petrona", Georgia, "Times New Roman", serif;
+  /* Typography — GFS Didot as the default font everywhere */
+  --default-font-family: "GFS Didot", Georgia, "Times New Roman", serif;
+  --font-sans: "GFS Didot", Georgia, "Times New Roman", serif;
+  --font-serif: "GFS Didot", Georgia, "Times New Roman", serif;
+  --font-display: "GFS Didot", Georgia, "Times New Roman", serif;
 
   /* Brand palette — surfaces, brand marks, and accents */
   --color-soft-linen: #ede8de;
@@ -41,6 +41,11 @@
 
   /* Semantic accent alias */
   --color-accent: #e4408c;
+
+  /* Border radius — Skeleton UI-style semantic tokens */
+  --radius-base: 0.5rem; /* Buttons, inputs, interactive controls (rounded-base) */
+  --radius-container: 1rem; /* Cards, panels, media frames (rounded-container) */
+  --radius-inner: 0.75rem; /* Nested elements inside containers (rounded-inner) */
 }
 
 /*

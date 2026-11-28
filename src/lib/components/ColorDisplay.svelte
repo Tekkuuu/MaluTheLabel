@@ -8,7 +8,7 @@
 	let { color }: Props = $props();
 </script>
 
-<figure class="overflow-hidden bg-soft-linen rounded-2xl">
+<figure class="overflow-hidden bg-soft-linen rounded-container">
 	<img
 		src={color.src}
 		alt={`Kolor sznurka #${color.code}`}

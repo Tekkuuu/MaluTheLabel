@@ -10,9 +10,9 @@
 	let { children }: LayoutProps = $props();
 
 	const navLinks = [
-		{ href: "/sklep", label: "Sklep" },
-		{ href: "/kolekcja", label: "Kolekcja" },
-		{ href: "/kolory", label: "Dostępne kolory" },
+		{ href: "/shop", label: "Sklep" },
+		{ href: "/collection", label: "Kolekcja" },
+		{ href: "/colors", label: "Dostępne kolory" },
 	] as const;
 
 	let mobileMenuOpen = $state(false);

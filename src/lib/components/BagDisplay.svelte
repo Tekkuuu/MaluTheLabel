@@ -9,10 +9,10 @@
   let { bag }: Props = $props();
 </script>
 
-<article class="surface-elevated flex flex-col overflow-hidden rounded-2xl">
+<article class="surface-elevated flex flex-col overflow-hidden rounded-container">
   {#if bag.image && !bag.comingSoon}
     <div
-      class="aspect-2/3 w-full overflow-hidden bg-stone-brown text-soft-linen rounded-t-2xl"
+      class="aspect-2/3 w-full overflow-hidden bg-stone-brown text-soft-linen rounded-t-container"
     >
       <img
         src={bag.image}
