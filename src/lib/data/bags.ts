@@ -9,16 +9,32 @@ export interface BagInfoItem {
 export interface BagItem {
   id: string;
   name: string;
+  price: number;
   description: string;
   image?: string;
   info?: BagInfoItem[];
-  comingSoon?: boolean;
+}
+
+export function formatPrice(amount: number): string {
+  return `${amount} zł`;
 }
 
 export const bags: BagItem[] = [
   {
+    id: "no-1-standard",
+    name: "No. 1 Standard",
+    price: 230,
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    info: [
+      { property: "Szerokość", value: "36 cm" },
+      { property: "Wysokość", value: "21 cm" },
+    ],
+  },
+  {
     id: "no-1-mini",
     name: "No. 1 Mini",
+    price: 170,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     image: no1MiniImg,
@@ -31,6 +47,7 @@ export const bags: BagItem[] = [
   {
     id: "no-2",
     name: "No. 2",
+    price: 170,
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
     image: no2Img,
@@ -43,13 +60,12 @@ export const bags: BagItem[] = [
   {
     id: "no-3",
     name: "No. 3",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    comingSoon: true,
-  },
-  {
-    id: "no-4",
-    name: "No. 4",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    comingSoon: true,
+    price: 300,
+    description:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.",
+    info: [
+      { property: "Szerokość", value: "40 cm" },
+      { property: "Wysokość", value: "26 cm" },
+    ],
   },
 ];

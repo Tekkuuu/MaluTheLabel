@@ -10,7 +10,7 @@
 </script>
 
 <article class="surface-elevated flex flex-col overflow-hidden rounded-container">
-  {#if bag.image && !bag.comingSoon}
+  {#if bag.image}
     <div
       class="aspect-2/3 w-full overflow-hidden bg-stone-brown text-soft-linen rounded-t-container"
     >
@@ -33,7 +33,7 @@
       >
         {@html Signet}
       </span>
-      <span class="tracking-[0.2em] uppercase text-ink-muted">Wkrótce</span>
+      <span class="tracking-[0.2em] uppercase text-ink-muted">Zdjęcie wkrótce</span>
     </div>
   {/if}
 

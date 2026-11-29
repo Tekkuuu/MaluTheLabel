@@ -5,7 +5,9 @@
 	import Logotype from "#lib/assets/logotype.svg?raw";
 	import type { LayoutProps } from "./$types";
 	import Menu from "@lucide/svelte/icons/menu";
+	import ShoppingBag from "@lucide/svelte/icons/shopping-bag";
 	import X from "@lucide/svelte/icons/x";
+	import { cart } from "#lib/stores/cart.svelte.js";
 
 	let { children }: LayoutProps = $props();
 
@@ -85,8 +87,23 @@
 			</a>
 		</div>
 
-		<!-- Right: Reserved -->
-		<div class="flex items-center justify-end"></div>
+		<!-- Right: Cart link -->
+		<div class="flex items-center justify-end">
+			<a
+				href="/cart"
+				aria-label="Koszyk"
+				class="relative inline-flex items-center gap-1.5 p-2 text-soft-linen transition-colors hover:text-khaki-beige"
+			>
+				<ShoppingBag class="size-5" />
+				{#if cart.totalItems > 0}
+					<span
+						class="surface-accent inline-flex min-w-5 items-center justify-center rounded-full px-1.5 py-0.5 text-xs leading-none font-bold"
+					>
+						{cart.totalItems}
+					</span>
+				{/if}
+			</a>
+		</div>
 	</nav>
 
 	<!-- Mobile navigation drawer -->
