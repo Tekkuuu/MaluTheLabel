@@ -32,21 +32,23 @@
 
 <main class="container mx-auto space-y-4 p-4">
 	<!-- O nas -->
-	<section class="max-w-3xl space-y-2">
+	<section class="space-y-2 flex-col">
 		<h1 class="text-3xl font-bold tracking-wide text-ink md:text-4xl">
 			O nas
 		</h1>
-		<p class="leading-relaxed text-onyx">
-			Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-			tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-			veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-			commodo consequat.
-		</p>
-		<p class="leading-relaxed text-onyx">
-			Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-			dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-			proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-		</p>
+    <div class="bg-khaki-beige p-2 flex flex-col gap-2 rounded-container">
+      <p class="leading-relaxed text-onyx">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat.
+      </p>
+      <p class="leading-relaxed text-onyx">
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+        dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+        proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+    </div>
 	</section>
 
 	<!-- Zakładki / przejścia do podstron w formie card-ów -->
@@ -82,7 +84,7 @@
 					<div>
 						<a
 							href={section.href}
-							class="surface-accent inline-block rounded-base px-3 py-1.5 text-xs tracking-[0.16em] uppercase transition-opacity hover:opacity-90"
+							class="hover:bg-surface-accent bg-khaki-beige inline-block rounded-base px-2 py-1 text-xs tracking-[0.16em] uppercase transition-color duration-150 border border-stone-brown hover:border-accent"
 						>
 							{section.cta}
 						</a>
